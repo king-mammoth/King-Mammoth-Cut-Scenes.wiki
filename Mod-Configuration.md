@@ -1,0 +1,3 @@
+# Mod Configuration
+
+The mod configuration file is located in "config/KingMammothCutScenes/kingmammothcutscenes.cfg". In the file, you will notice that there will be two categories. One that says "internal", and another that says "settings". Do not edit the settings of any component in the internal category, because that category is used for storing information the mod needs to load up. However, in settings, you have the option of changing any of the components there. 
