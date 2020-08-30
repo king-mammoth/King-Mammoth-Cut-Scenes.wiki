@@ -1,1 +1,1 @@
-Welcome to the King-Mammoth-Cut-Scenes wiki!
+Welcome to the King-Mammoth-Cut-Scenes wiki! Please take a look at the following categories:
