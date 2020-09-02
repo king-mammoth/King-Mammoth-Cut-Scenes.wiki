@@ -31,4 +31,4 @@ You will notice that there are two sections. `internal` and `settings`. You may 
 
 **`B:showSkipButton=true`** : (True/False) Determines whether the skip button should be shown in the video. The skip button is a button which is shown whenever the player finishes the current task. (Loading into a World, Splash Screen, etc)
 
-**`D:transperency=1`** : (0 ≤ X ≤ 1 : X instanceof **Float**.class) Determines the transperency of the video screen if it shows up. (Note, if you set the transperency to 0, the video screen will not be shown at all, however the video itself will still be playing -- just not being seen) 
+**`D:transperency=1`** : (0 ≤ X ≤ 1 : X instanceof **float**.class) Determines the transperency of the video screen if it shows up. (Note, if you set the transperency to 0, the video screen will not be shown at all, however the video itself will still be playing -- just not being seen) 
