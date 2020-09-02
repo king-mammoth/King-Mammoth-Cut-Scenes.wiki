@@ -45,11 +45,11 @@ Note: If you have the `loadworld` event in one of your JSON files, the event is 
 	2) If you are using the `killmob` class, you would put in the second value the **mob name** of the mob that would trigger the event when killed.
 	3) If you are using the `location` class, you would put in the second value the **dimension id** of the dimension that you would want the event to trigger at. The dimension id should be in a String, like "0" for the Overworld, or "-1" for the Nether.
 
-**`url`**: (String) A String which contains the url for a **Youtube Video**. Most Youtube links are supported, but some examples include `https://www.youtube.com/watch?v=MmB9b5njVbA`. The mod loads the videos using **Youtube Links Only**. 
+**`url`**: (X instanceof **String**.class) A String which contains the url for a **Youtube Video**. Most Youtube links are supported, but some examples include `https://www.youtube.com/watch?v=MmB9b5njVbA`. The mod loads the videos using **Youtube Links Only**. 
 
-**`width`**: (Integer) An Integer which contains the **width** for the Video Player. If set to -1, it will default to the width of the Minecraft screen.
+**`width`**: (-1 ≤ X : X instanceof **int**.class) An Integer which contains the **width** for the Video Player. If set to -1, it will default to the width of the Minecraft screen.
 
-**`height`**: (Integer) An Integer which contains the **height** for the Video Player. If set to -1, it will default to the height of the Minecraft screen.
+**`height`**: (-1 ≤ X : X instanceof **int**.class) An Integer which contains the **height** for the Video Player. If set to -1, it will default to the height of the Minecraft screen.
 
 The rest of the parameters are custom **JQuery Parameters** that are appended to the Youtube URL. You can read about each of these [here](https://developers.google.com/youtube/player_parameters#Parameters) to see what each of the values do. Some parameters that aren't supported are removed because they aren't necessary in the mod.
 
