@@ -27,7 +27,7 @@ By default, the mod generates a JSON file (called ExampleScene.json) that gives 
 }
 ```
 All cut scene JSON files should be located in the `config/KingMammothCutScenes` folder.
-By default, the mod reads all files in the `config/KingMammothCutScenes` folder which have a **`.json`** extension. If you want to disable certain cut scenes, you should add a **`.disabled`** extension at the end of the file, so it doesn't read the file into the mod. The values in the file include:
+By default, the mod reads all files in the `config/KingMammothCutScenes` folder which have a **`.json`** extension. If you want to disable certain cut scenes, you should add a **`.disabled`** extension at the end of the file, so it doesn't read the file into the mod. You may only have **1 event for 1 File**. The values you can tweak and change in the file include:
 
 **`event`**: (JSON Array : length == 2) A JSON array with a length of 2, where the first value of the array determines the **event that should be handled**, and the second value of the array determines the **specific item, block, or mob killed** if needed in the event.
 
@@ -39,6 +39,7 @@ By default, the mod reads all files in the `config/KingMammothCutScenes` folder 
 	5) `obtainitem` : Triggered when the player **Obtains a Specific Item**.
 	6) `killmob` : Triggered when the player kills a **Specific Mob**.
 	7) `location` : Triggered when the player visits a **Specific Dimension**.
+Note: If you have the `loadworld` event in one of your JSON files, the event is only triggered if the world the player is entering **already exists**. Otherwise during world creation it follows the `createworld` event.
 - The second value of the array should be also a String which contains the specific Entity required for the event to trigger. For example:
 	1) If you are using the `obtainitem` class, you would put in the second value the **unlocalized name** of the item or block that would trigger the event.
 	2) If you are using the `killmob` class, you would put in the second value the **mob name** of the mob that would trigger the event when killed.
