@@ -1,0 +1,1 @@
+Contributing to the Wiki is simple. Make an issue in the issue tracker and we will add it with your name to credit you!
